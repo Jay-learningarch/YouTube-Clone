@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Position practice</title>
+    <style>
+      .header {
+        display: flex;
+        flex-direction: row;
+        height: 56px;
+        justify-content: space-between;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        background-color: #fff;
+        margin-bottom: 10px;
+        border-bottom-width: 1px;
+        border-bottom-style: solid;
+        border-bottom-color: rgb(233, 225, 225);
+        z-index: 100;
+      }
+
+      .left-section {
+        display: flex;
+        align-items: center;
+      }
+
+      .hamburger-icon {
+        height: 25px;
+        margin-left: 23px;
+        margin-right: 15px;
+        cursor: pointer;
+      }
+
+      .youtube-logo {
+        height: 24px;
+        margin-left: 15px;
+        cursor: pointer;
+      }
+
+      .middle-section {
+        flex: 1;
+        margin-left: 70px;
+        margin-right: 35px;
+        max-width: 550px;
+        display: flex;
+        align-items: center;
+      }
+
+      .search-bar {
+        flex: 1;
+        height: 40px;
+        border: 1px solid #ccc;
+        border-radius: 2px;
+        padding-left: 10px;
+        font-size: 16px;
+        box-shadow: inset 0px 0px 2px rgba(0, 0, 0, 0.15);
+        width: 0;
+      }
+
+      .search-bar::placeholder {
+        color: #999;
+        font-family: Roboto, Arial, Helvetica, sans-serif;
+      }
+
+      .search-button {
+        background-color: #f8f8f8;
+        border: 1px solid #ccc;
+        border-radius: 2px;
+        height: 45px;
+        width: 65px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 10px;
+        cursor: pointer;
+        margin-left: -1px;
+      }
+
+      .search-icon {
+        height: 25px;
+      }
+
+      .mic-button {
+        background-color: #f8f8f8;
+        border: none;
+        border-radius: 20px;
+        height: 40px;
+        width: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+      }
+
+      .right-section {
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+      }
+
+      .upload-icon {
+        height: 25px;
+        margin-right: 20px;
+        cursor: pointer;
+      }
+
+      .youtube-apps-icon {
+        height: 25px;
+        margin-right: 20px;
+        cursor: pointer;
+      }
+
+      .notifications-icon {
+        height: 25px;
+        margin-right: 20px;
+        cursor: pointer;
+      }
+
+      .notifications-container {
+        position: relative;
+      }
+
+      .notification-badge {
+        position: absolute;
+        top: -3px;
+        right: +13px;
+        background-color: rgb(207, 7, 7);
+        color: white;
+        border-radius: 50%;
+        padding: 2px 6px;
+        font-size: 12px;
+        font-family: Roboto, Arial, Helvetica, sans-serif;
+      }
+
+      .my-profile-picture {
+        height: 32px;
+        border-radius: 50%;
+        margin-right: 20px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body></body>
+</html>
